@@ -76,7 +76,7 @@ The C source modules cover:
 1.  Clone the repository:
 
     ``` bash
-    git clone <YOUR_REPOSITORY_URL>
+    git clone https://github.com/aamit115/CIPHERCLOUD_UG_3_IDS-III-2026-T038_CIPHORYX.git
     cd ciphercloud
     ```
 
