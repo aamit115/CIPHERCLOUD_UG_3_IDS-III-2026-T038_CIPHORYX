@@ -1219,7 +1219,7 @@ PAGE = r"""
                             <td><strong>${l.action}</strong></td>
                             <td>#${l.target_file_id}</td>
                             <td><span class="badge badge-green">${l.status}</span></td>
-                            <td>${l.timestamp || '-'}</td>
+                            <td>${l.timestamp ? new Date(l.timestamp).toLocaleString() : 'Not Available'}</td>
                         </tr>
                     `;
                 });
